@@ -1,0 +1,222 @@
+[
+  {
+    "customer_id": "CUST001",
+    "first_name": "John",
+    "last_name": "Doe",
+    "email": "john.doe@email.com",
+    "phone": "081234567890",
+    "address": "Jakarta",
+    "date_of_birth": "1990-01-01",
+    "account_balance": 1000.50,
+    "created_at": "2026-03-11T10:00:00"
+  },
+  {
+    "customer_id": "CUST002",
+    "first_name": "Sarah",
+    "last_name": "Johnson",
+    "email": "sarah.j@email.com",
+    "phone": "082345678901",
+    "address": "Bandung",
+    "date_of_birth": "1988-05-15",
+    "account_balance": 2500.75,
+    "created_at": "2026-03-11T10:15:00"
+  },
+  {
+    "customer_id": "CUST003",
+    "first_name": "Michael",
+    "last_name": "Chen",
+    "email": "michael.chen@email.com",
+    "phone": "083456789012",
+    "address": "Surabaya",
+    "date_of_birth": "1992-09-23",
+    "account_balance": 3200.00,
+    "created_at": "2026-03-11T10:30:00"
+  },
+  {
+    "customer_id": "CUST004",
+    "first_name": "Linda",
+    "last_name": "Wijaya",
+    "email": "linda.w@email.com",
+    "phone": "084567890123",
+    "address": "Medan",
+    "date_of_birth": "1985-11-30",
+    "account_balance": 4500.25,
+    "created_at": "2026-03-11T10:45:00"
+  },
+  {
+    "customer_id": "CUST005",
+    "first_name": "David",
+    "last_name": "Kurniawan",
+    "email": "david.k@email.com",
+    "phone": "085678901234",
+    "address": "Yogyakarta",
+    "date_of_birth": "1991-07-12",
+    "account_balance": 1875.30,
+    "created_at": "2026-03-11T11:00:00"
+  },
+  {
+    "customer_id": "CUST006",
+    "first_name": "Maria",
+    "last_name": "Garcia",
+    "email": "maria.g@email.com",
+    "phone": "086789012345",
+    "address": "Semarang",
+    "date_of_birth": "1989-03-08",
+    "account_balance": 5600.90,
+    "created_at": "2026-03-11T11:15:00"
+  },
+  {
+    "customer_id": "CUST007",
+    "first_name": "Robert",
+    "last_name": "Tan",
+    "email": "robert.tan@email.com",
+    "phone": "087890123456",
+    "address": "Palembang",
+    "date_of_birth": "1987-12-19",
+    "account_balance": 3325.45,
+    "created_at": "2026-03-11T11:30:00"
+  },
+  {
+    "customer_id": "CUST008",
+    "first_name": "Jennifer",
+    "last_name": "Lee",
+    "email": "jennifer.lee@email.com",
+    "phone": "088901234567",
+    "address": "Makassar",
+    "date_of_birth": "1993-06-25",
+    "account_balance": 2150.60,
+    "created_at": "2026-03-11T11:45:00"
+  },
+  {
+    "customer_id": "CUST009",
+    "first_name": "William",
+    "last_name": "Santoso",
+    "email": "william.s@email.com",
+    "phone": "089012345678",
+    "address": "Denpasar",
+    "date_of_birth": "1986-04-17",
+    "account_balance": 4780.15,
+    "created_at": "2026-03-11T12:00:00"
+  },
+  {
+    "customer_id": "CUST010",
+    "first_name": "Elizabeth",
+    "last_name": "Wong",
+    "email": "elizabeth.w@email.com",
+    "phone": "081112233445",
+    "address": "Balikpapan",
+    "date_of_birth": "1990-08-03",
+    "account_balance": 1925.80,
+    "created_at": "2026-03-11T12:15:00"
+  },
+  {
+    "customer_id": "CUST011",
+    "first_name": "James",
+    "last_name": "Pratama",
+    "email": "james.p@email.com",
+    "phone": "082223344556",
+    "address": "Manado",
+    "date_of_birth": "1994-02-28",
+    "account_balance": 2850.35,
+    "created_at": "2026-03-11T12:30:00"
+  },
+  {
+    "customer_id": "CUST012",
+    "first_name": "Patricia",
+    "last_name": "Haryanto",
+    "email": "patricia.h@email.com",
+    "phone": "083334455667",
+    "address": "Pekanbaru",
+    "date_of_birth": "1988-10-11",
+    "account_balance": 6050.70,
+    "created_at": "2026-03-11T12:45:00"
+  },
+  {
+    "customer_id": "CUST013",
+    "first_name": "Christopher",
+    "last_name": "Lim",
+    "email": "chris.lim@email.com",
+    "phone": "084445566778",
+    "address": "Banjarmasin",
+    "date_of_birth": "1991-01-22",
+    "account_balance": 1425.95,
+    "created_at": "2026-03-11T13:00:00"
+  },
+  {
+    "customer_id": "CUST014",
+    "first_name": "Jessica",
+    "last_name": "Setiawan",
+    "email": "jessica.s@email.com",
+    "phone": "085556677889",
+    "address": "Pontianak",
+    "date_of_birth": "1993-09-14",
+    "account_balance": 3750.40,
+    "created_at": "2026-03-11T13:15:00"
+  },
+  {
+    "customer_id": "CUST015",
+    "first_name": "Thomas",
+    "last_name": "Gunawan",
+    "email": "thomas.g@email.com",
+    "phone": "086667788990",
+    "address": "Batam",
+    "date_of_birth": "1987-07-07",
+    "account_balance": 5125.55,
+    "created_at": "2026-03-11T13:30:00"
+  },
+  {
+    "customer_id": "CUST016",
+    "first_name": "Nancy",
+    "last_name": "Kusuma",
+    "email": "nancy.k@email.com",
+    "phone": "087778899001",
+    "address": "Lombok",
+    "date_of_birth": "1992-12-05",
+    "account_balance": 2230.85,
+    "created_at": "2026-03-11T13:45:00"
+  },
+  {
+    "customer_id": "CUST017",
+    "first_name": "Daniel",
+    "last_name": "Susanto",
+    "email": "daniel.s@email.com",
+    "phone": "088889900112",
+    "address": "Malang",
+    "date_of_birth": "1989-05-30",
+    "account_balance": 4050.25,
+    "created_at": "2026-03-11T14:00:00"
+  },
+  {
+    "customer_id": "CUST018",
+    "first_name": "Michelle",
+    "last_name": "Ong",
+    "email": "michelle.ong@email.com",
+    "phone": "089990011223",
+    "address": "Padang",
+    "date_of_birth": "1994-08-19",
+    "account_balance": 1680.50,
+    "created_at": "2026-03-11T14:15:00"
+  },
+  {
+    "customer_id": "CUST019",
+    "first_name": "Kevin",
+    "last_name": "Halim",
+    "email": "kevin.h@email.com",
+    "phone": "081001122334",
+    "address": "Samarinda",
+    "date_of_birth": "1986-03-27",
+    "account_balance": 3245.90,
+    "created_at": "2026-03-11T14:30:00"
+  },
+  {
+    "customer_id": "CUST020",
+    "first_name": "Angela",
+    "last_name": "Tjandra",
+    "email": "angela.t@email.com",
+    "phone": "082112233445",
+    "address": "Jayapura",
+    "date_of_birth": "1991-11-11",
+    "account_balance": 4410.75,
+    "created_at": "2026-03-11T14:45:00"
+  }
+]
